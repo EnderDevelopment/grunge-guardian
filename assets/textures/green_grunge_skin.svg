@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Minecraft skin, 64x64 layout, front faces: head(8,8) body(20,20) arm R(40,20) arm L(52,20) leg R(4,20) leg L(20,20) -->
+
+  <!-- ===== HEAD front (8,8 to 16,16) ===== -->
+  <g>
+    <!-- green skin base -->
+    <rect x="8" y="8" width="8" height="8" fill="#6aa84f"/>
+    <!-- messy dark brown hair covering forehead: top rows + uneven fringe -->
+    <rect x="8" y="8" width="8" height="1" fill="#3b2a1a"/>
+    <rect x="8" y="9" width="8" height="1" fill="#4a3421"/>
+    <!-- uneven fringe strands -->
+    <rect x="8" y="10" width="2" height="1" fill="#3b2a1a"/>
+    <rect x="11" y="10" width="1" height="1" fill="#3b2a1a"/>
+    <rect x="13" y="10" width="1" height="1" fill="#2e2013"/>
+    <rect x="15" y="10" width="1" height="1" fill="#3b2a1a"/>
+    <!-- side hair locks -->
+    <rect x="8" y="10" width="1" height="2" fill="#4a3421"/>
+    <rect x="15" y="10" width="1" height="2" fill="#4a3421"/>
+    <!-- eyes: confident look -->
+    <rect x="9" y="11" width="2" height="1" fill="#2b1d10"/>
+    <rect x="13" y="11" width="2" height="1" fill="#2b1d10"/>
+    <rect x="10" y="11" width="1" height="1" fill="#5a3d22"/>
+    <rect x="13" y="11" width="0.0001" height="0.0001" fill="none"/>
+    <!-- smirk mouth: uneven, corner raised on his right -->
+    <rect x="10" y="14" width="1" height="1" fill="#2e5c22"/>
+    <rect x="11" y="13.5" width="1" height="1" fill="#2e5c22"/>
+    <rect x="12" y="13" width="1" height="1" fill="#2e5c22"/>
+    <rect x="13" y="13.5" width="1" height="1" fill="#2e5c22"/>
+    <!-- shading -->
+    <rect x="15" y="14" width="1" height="2" fill="#5c9344"/>
+    <rect x="8" y="14" width="1" height="2" fill="#5c9344"/>
+  </g>
+
+  <!-- ===== BODY front (20,20 to 28,32) ===== -->
+  <g>
+    <!-- dark brown vintage band t-shirt base -->
+    <rect x="20" y="20" width="8" height="12" fill="#4a3222"/>
+    <!-- worn/faded vintage patches -->
+    <rect x="21" y="22" width="1" height="1" fill="#5a3d2b"/>
+    <rect x="26" y="25" width="1" height="1" fill="#5a3d2b"/>
+    <rect x="22" y="29" width="1" height="1" fill="#3a261a"/>
+    <!-- band graphic: faded skull print -->
+    <rect x="23" y="23" width="2" height="2" fill="#c8b98a"/>
+    <rect x="22" y="25" width="4" height="1" fill="#b3a478"/>
+    <rect x="23" y="26" width="1" height="1" fill="#b3a478"/>
+    <rect x="25" y="26" width="1" height="1" fill="#b3a478"/>
+    <!-- distressed tear in tee -->
+    <rect x="26" y="30" width="1" height="1" fill="#6aa84f"/>
+    <rect x="27" y="31" width="1" height="1" fill="#6aa84f"/>
+    <!-- hem shadow -->
+    <rect x="20" y="31" width="8" height="1" fill="#3a261a"/>
+  </g>
+
+  <!-- ===== RIGHT ARM front (40,20 to 44,32) ===== -->
+  <g>
+    <!-- beige long sleeve (lower arm visible under short tee sleeve) -->
+    <rect x="40" y="20" width="4" height="12" fill="#cbb899"/>
+    <!-- dark brown tee sleeve covering shoulder/upper arm -->
+    <rect x="40" y="20" width="4" height="3" fill="#4a3222"/>
+    <rect x="40" y="23" width="4" height="1" fill="#3a261a"/>
+    <!-- beige sleeve shading + grunge smudge -->
+    <rect x="40" y="24" width="1" height="8" fill="#b7a486"/>
+    <rect x="42" y="27" width="1" height="1" fill="#a3926f"/>
+    <!-- green hand -->
+    <rect x="40" y="30" width="4" height="2" fill="#6aa84f"/>
+    <rect x="40" y="30" width="1" height="1" fill="#5c9344"/>
+  </g>
+
+  <!-- ===== LEFT ARM front (52,20 to 56,32) ===== -->
+  <g>
+    <rect x="52" y="20" width="4" height="12" fill="#cbb899"/>
+    <rect x="52" y="20" width="4" height="3" fill="#4a3222"/>
+    <rect x="52" y="23" width="4" height="1" fill="#3a261a"/>
+    <rect x="55" y="24" width="1" height="8" fill="#b7a486"/>
+    <rect x="53" y="28" width="1" height="1" fill="#a3926f"/>
+    <rect x="52" y="30" width="4" height="2" fill="#6aa84f"/>
+    <rect x="55" y="30" width="1" height="1" fill="#5c9344"/>
+  </g>
+
+  <!-- ===== RIGHT LEG front (4,20 to 8,32) ===== -->
+  <g>
+    <!-- distressed brown cargo pants -->
+    <rect x="4" y="20" width="4" height="12" fill="#6e5233"/>
+    <!-- fabric shading -->
+    <rect x="4" y="20" width="1" height="10" fill="#5c4327"/>
+    <rect x="7" y="20" width="1" height="10" fill="#7d6040"/>
+    <!-- side cargo pocket -->
+    <rect x="6" y="24" width="2" height="3" fill="#5c4327"/>
+    <rect x="6" y="24" width="2" height="1" fill="#4a3620"/>
+    <!-- distressed scuffs -->
+    <rect x="4" y="23" width="1" height="1" fill="#8a6d48"/>
+    <rect x="5" y="28" width="2" height="1" fill="#8a6d48"/>
+    <rect x="6" y="21" width="1" height="1" fill="#8a6d48"/>
+    <!-- black sneaker -->
+    <rect x="4" y="30" width="4" height="1" fill="#1c1c1c"/>
+    <rect x="4" y="31" width="4" height="1" fill="#111111"/>
+    <!-- thick white sole -->
+    <rect x="3" y="31" width="1" height="1" fill="#e8e8e8"/>
+  </g>
+
+  <!-- ===== LEFT LEG front (20,20 to 24,32) ===== -->
+  <g>
+    <rect x="20" y="20" width="4" height="12" fill="#6e5233"/>
+    <rect x="20" y="20" width="1" height="10" fill="#5c4327"/>
+    <rect x="23" y="20" width="1" height="10" fill="#7d6040"/>
+    <rect x="20" y="24" width="2" height="3" fill="#5c4327"/>
+    <rect x="20" y="24" width="2" height="1" fill="#4a3620"/>
+    <rect x="23" y="23" width="1" height="1" fill="#8a6d48"/>
+    <rect x="21" y="28" width="2" height="1" fill="#8a6d48"/>
+    <rect x="20" y="21" width="1" height="1" fill="#8a6d48"/>
+    <rect x="20" y="30" width="4" height="1" fill="#1c1c1c"/>
+    <rect x="20" y="31" width="4" height="1" fill="#111111"/>
+    <rect x="19" y="31" width="1" height="1" fill="#e8e8e8"/>
+  </g>
+</svg>
